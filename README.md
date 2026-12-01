@@ -4,8 +4,8 @@
 > - 🔍 Buscando ser 1% melhor a cada dia
 > - ⛪ Cristão
 
-> "O Senhor Deus colocou o homem no jardim do Éden para cuidar dele e cultivá-lo."
-> — *Gênesis 2:15*
+> "Habilidoso em seu trabalho; chamado para servir diante de reis."
+> — *Provérbios 22:29*
 
 <br>
 
